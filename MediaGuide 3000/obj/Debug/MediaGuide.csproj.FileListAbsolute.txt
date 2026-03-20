@@ -1,0 +1,31 @@
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\MediaGuide 3000.exe.config
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\MediaGuide 3000.exe
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\MediaGuide 3000.pdb
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\obj\Debug\MediaGuide.csproj.AssemblyReference.cache
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\obj\Debug\MediaGuide_3000.MainForm.resources
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\obj\Debug\MediaGuide_3000.Properties.Resources.resources
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\obj\Debug\MediaGuide.csproj.GenerateResource.cache
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\obj\Debug\MediaGuide.csproj.CoreCompileInputs.cache
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\obj\Debug\MediaGuide 3000.exe
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\obj\Debug\MediaGuide 3000.pdb
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\System.Data.SQLite.dll
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\System.Data.SQLite.xml
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\obj\Debug\MediaGuide.csproj.Up2Date
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Титаник.png
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Comedy Club.jpg
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Аватар.jpg
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Бригада.jpg
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Время.jpg
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Друзья.jpg
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Игра престолов.jpg
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Мент.jpg
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Новости.png
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Уральские пельмени.jpg
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Холоп.jpg
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\Что Где Когда.jpg
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\Resources\logo.jpg
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\logo.ico
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\MediaGuide 3000.exe.manifest
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\bin\Debug\MediaGuide 3000.application
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\obj\Debug\MediaGuide 3000.exe.manifest
+C:\Users\zhuch\source\repos\MediaGuide 3000\MediaGuide 3000\obj\Debug\MediaGuide 3000.application
